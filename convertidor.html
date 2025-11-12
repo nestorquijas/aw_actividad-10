@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor de Divisas</title>
+    <link rel="stylesheet" href="css/style2.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Convertidor de Divisas</h2>
+        <input type="number" id="cantidad" placeholder="Cantidad en moneda origen">
+    <br>
+    <select id="monedaOrigen">
+        <option value="MXN">🇲🇽 Peso Mexicano</option>
+        <option value="USD">🇺🇸 Dólar</option>
+        <option value="EUR">🇪🇺 Euro</option>
+        <option value="JPY">🇯🇵 Yen</option>
+    </select>
+    
+    <select id="monedaDestino">
+        <option value="USD">🇺🇸 Dólar</option>
+        <option value="MXN">🇲🇽 Peso Mexicano</option>
+        <option value="EUR">🇪🇺 Euro</option>
+        <option value="JPY">🇯🇵 Yen</option>
+    </select>
+    <br>
+    <button id="convertir">Convertir</button>
+    <p id="resultado"></p>
+    <a href="index.html" class="volver">Volver al menú</a>
+    </div>
+    <script src="js/divisas.js"></script>
+</body>
+</html>

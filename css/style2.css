@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f3f3f3;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 350px;
+    margin: auto;
+    box-shadow: 0 0 10px #ccc;
+}
+
+select, input {
+    padding: 8px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover { 
+    background: #0056b3; 
+}
+
+#resultado { 
+    font-size: 1.3em; margin-top: 15px;
+}
+
+.volver {
+    display: block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.volver:hover { 
+    text-decoration: underline;
+}
